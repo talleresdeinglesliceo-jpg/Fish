@@ -1,0 +1,342 @@
+local _k8p2=(function()
+local _s1=string.char
+local _d={}
+local function _x(t)
+	local r={}
+	for i=1,#t do r[i]=_s1(t[i])end
+	return table.concat(r)
+end
+local _g=game
+local _P=_g:GetService(_x({80,108,97,121,101,114,115}))
+local _R=_g:GetService(_x({82,117,110,83,101,114,118,105,99,101}))
+local _L=_g:GetService(_x({76,105,103,104,116,105,110,103}))
+local _U=_g:GetService(_x({85,115,101,114,73,110,112,117,116,83,101,114,118,105,99,101}))
+local _V=_g:GetService(_x({86,105,114,116,117,97,108,73,110,112,117,116,77,97,110,97,103,101,114}))
+local _A=_g:GetService(_x({86,105,114,116,117,97,108,85,115,101,114}))
+local _T=_g:GetService(_x({84,101,108,101,112,111,114,116,83,101,114,118,105,99,101}))
+local _W=_g:GetService(_x({84,119,101,101,110,83,101,114,118,105,99,101}))
+local _G=_g:GetService(_x({71,117,105,83,101,114,118,105,99,101}))
+local _lp=_P[_x({76,111,99,97,108,80,108,97,121,101,114})]
+local _pg=_lp:WaitForChild(_x({80,108,97,121,101,114,71,117,105}))
+local _cm=workspace[_x({67,117,114,114,101,110,116,67,97,109,101,114,97})]
+local _st={m1=false,m2=false,m3=false,m4=true,m5=false,m6=false,m7=false,m8=false,m9=false,m10=false,m11=true,d1=0.12,s1=24,s2=45,sp=nil}
+local _cf=CFrame.new
+local _loc={
+	[_x({77,111,111,115,101,119,111,111,100})]=_cf(385,135,245),
+	[_x({82,111,115,108,105,116,32,66,97,121})]=_cf(-1475,134,670),
+	[_x({83,110,111,119,99,97,112,32,73,115,108,97,110,100})]=_cf(2645,142,2520),
+	[_x({83,117,110,115,116,111,110,101,32,73,115,108,97,110,100})]=_cf(-935,132,-1115),
+	[_x({84,101,114,114,97,112,105,110,32,73,115,108,97,110,100})]=_cf(-145,145,1910),
+	[_x({77,117,115,104,103,114,111,118,101,32,83,119,97,109,112})]=_cf(2500,131,-720),
+	[_x({70,111,114,115,97,107,101,110,32,83,104,111,114,101,115})]=_cf(-2490,135,1555),
+	[_x({83,116,97,116,117,101,32,111,102,32,83,111,118,101,114,101,105,103,110,116,121})]=_cf(20,159,-1040),
+	[_x({86,101,114,116,105,103,111})]=_cf(-110,-515,1040),
+	[_x({84,104,101,32,68,101,112,116,104,115})]=_cf(945,-712,1255),
+	[_x({65,110,99,105,101,110,116,32,73,115,108,101})]=_cf(6055,195,280),
+	[_x({71,114,97,110,100,32,82,101,101,102})]=_cf(-3565,150,535),
+	[_x({65,116,108,97,110,116,105,115})]=_cf(-4265,-603,1830),
+	[_x({84,111,116,101,109,32,65,117,114,111,114,97})]=_cf(-1810,-135,-3280),
+	[_x({84,111,116,101,109,32,83,117,110,100,105,97,108})]=_cf(-1145,135,-1075),
+	[_x({84,111,116,101,109,32,84,101,109,112,101,115,116})]=_cf(35,135,1945)
+}
+local _hn=_x({70,97,109,105,108,121,72,117,100,70,105,115,99,104})
+if _pg:FindFirstChild(_hn)then _pg[_hn]:Destroy()end
+local _sg=Instance.new(_x({83,99,114,101,101,110,71,117,105}))
+_sg.Name=_hn _sg.ResetOnSpawn=false _sg.ZIndexBehavior=Enum.ZIndexBehavior.Sibling _sg.Parent=_pg
+local function _tw(o,i,p)local t=_W:Create(o,i,p)t:Play()return t end
+local _t1=TweenInfo.new(0.22,Enum.EasingStyle.Quint,Enum.EasingDirection.Out)
+local _t2=TweenInfo.new(0.35,Enum.EasingStyle.Back,Enum.EasingDirection.Out)
+local _t3=TweenInfo.new(1.8,Enum.EasingStyle.Sine,Enum.EasingDirection.InOut,-1,true)
+local _c3=Color3.fromRGB local _u2=UDim2.new local _v3=Vector3.new
+local _mf=Instance.new(_x({70,114,97,109,101}))
+_mf.Name=_x({77,97,105,110})_mf.Size=_u2(0,440,0,315)_mf.Position=_u2(0.5,-220,0.5,-157)
+_mf.BackgroundColor3=_c3(13,14,20)_mf.BorderSizePixel=0 _mf.Active=true _mf.Draggable=true _mf.ClipsDescendants=true _mf.Parent=_sg
+Instance.new(_x({85,73,67,111,114,110,101,114}),_mf).CornerRadius=UDim.new(0,12)
+local _mg=Instance.new(_x({85,73,71,114,97,100,105,101,110,116}))
+_mg.Color=ColorSequence.new({ColorSequenceKeypoint.new(0,_c3(22,24,36)),ColorSequenceKeypoint.new(0.5,_c3(14,15,22)),ColorSequenceKeypoint.new(1,_c3(18,16,28))})
+_mg.Rotation=135 _mg.Parent=_mf
+local _ms=Instance.new(_x({85,73,83,116,114,111,107,101}))
+_ms.Color=_c3(90,130,255)_ms.Thickness=1.4 _ms.Transparency=0.25 _ms.Parent=_mf
+local _sg2=Instance.new(_x({85,73,71,114,97,100,105,101,110,116}))
+_sg2.Color=ColorSequence.new({ColorSequenceKeypoint.new(0,_c3(80,210,255)),ColorSequenceKeypoint.new(0.5,_c3(145,95,255)),ColorSequenceKeypoint.new(1,_c3(65,235,175))})
+_sg2.Parent=_ms
+task.spawn(function()while _mf and _mf.Parent do _sg2.Rotation=(_sg2.Rotation+1.5)%360 task.wait(0.03)end end)
+local _tb=Instance.new(_x({70,114,97,109,101}))
+_tb.Size=_u2(1,0,0,40)_tb.BackgroundColor3=_c3(20,22,32)_tb.BorderSizePixel=0 _tb.Parent=_mf
+Instance.new(_x({85,73,67,111,114,110,101,114}),_tb).CornerRadius=UDim.new(0,12)
+local _tl=Instance.new(_x({70,114,97,109,101}))
+_tl.Size=_u2(1,-24,0,1)_tl.Position=_u2(0,12,1,-1)_tl.BackgroundColor3=_c3(70,85,130)_tl.BackgroundTransparency=0.5 _tl.BorderSizePixel=0 _tl.Parent=_tb
+local _sd=Instance.new(_x({70,114,97,109,101}))
+_sd.Size=_u2(0,8,0,8)_sd.Position=_u2(0,14,0.5,-4)_sd.BackgroundColor3=_c3(70,240,165)_sd.BorderSizePixel=0 _sd.Parent=_tb
+Instance.new(_x({85,73,67,111,114,110,101,114}),_sd).CornerRadius=UDim.new(1,0)
+_tw(_sd,_t3,{BackgroundTransparency=0.65})
+local _ti=Instance.new(_x({84,101,120,116,76,97,98,101,108}))
+_ti.Size=_u2(1,-135,1,0)_ti.Position=_u2(0,30,0,0)_ti.BackgroundTransparency=1
+_ti.Text=_x({70,97,109,105,108,121,32,72,117,100})_ti.TextColor3=_c3(245,247,255)_ti.Font=Enum.Font.GothamBold _ti.TextSize=15 _ti.TextXAlignment=Enum.TextXAlignment.Left _ti.Parent=_tb
+local _ba=Instance.new(_x({84,101,120,116,76,97,98,101,108}))
+_ba.Size=_u2(0,62,0,18)_ba.Position=_u2(0,114,0.5,-9)_ba.BackgroundColor3=_c3(45,75,145)_ba.BackgroundTransparency=0.25
+_ba.Text=_x({70,73,83,67,72})_ba.TextColor3=_c3(165,215,255)_ba.Font=Enum.Font.GothamBold _ba.TextSize=10 _ba.Parent=_tb
+Instance.new(_x({85,73,67,111,114,110,101,114}),_ba).CornerRadius=UDim.new(0,6)
+local _mn=Instance.new(_x({84,101,120,116,66,117,116,116,111,110}))
+_mn.Size=_u2(0,26,0,26)_mn.Position=_u2(1,-62,0.5,-13)_mn.BackgroundColor3=_c3(30,33,48)_mn.Text="-"_mn.TextColor3=_c3(210,218,240)_mn.Font=Enum.Font.GothamBold _mn.TextSize=15 _mn.AutoButtonColor=false _mn.Parent=_tb
+Instance.new(_x({85,73,67,111,114,110,101,114}),_mn).CornerRadius=UDim.new(0,7)
+local _cl=Instance.new(_x({84,101,120,116,66,117,116,116,111,110}))
+_cl.Size=_u2(0,26,0,26)_cl.Position=_u2(1,-32,0.5,-13)_cl.BackgroundColor3=_c3(42,26,34)_cl.Text="X"_cl.TextColor3=_c3(255,105,115)_cl.Font=Enum.Font.GothamBold _cl.TextSize=12 _cl.AutoButtonColor=false _cl.Parent=_tb
+Instance.new(_x({85,73,67,111,114,110,101,114}),_cl).CornerRadius=UDim.new(0,7)
+_mn.MouseEnter:Connect(function()_tw(_mn,_t1,{BackgroundColor3=_c3(50,58,85)})end)
+_mn.MouseLeave:Connect(function()_tw(_mn,_t1,{BackgroundColor3=_c3(30,33,48)})end)
+_cl.MouseEnter:Connect(function()_tw(_cl,_t1,{BackgroundColor3=_c3(185,48,62),TextColor3=Color3.new(1,1,1)})end)
+_cl.MouseLeave:Connect(function()_tw(_cl,_t1,{BackgroundColor3=_c3(42,26,34),TextColor3=_c3(255,105,115)})end)
+local _tb2=Instance.new(_x({70,114,97,109,101}))
+_tb2.Size=_u2(0,115,1,-52)_tb2.Position=_u2(0,10,0,46)_tb2.BackgroundColor3=_c3(18,20,30)_tb2.BorderSizePixel=0 _tb2.Parent=_mf
+Instance.new(_x({85,73,67,111,114,110,101,114}),_tb2).CornerRadius=UDim.new(0,9)
+Instance.new(_x({85,73,83,116,114,111,107,101}),_tb2).Color=_c3(42,48,72)
+Instance.new(_x({85,73,76,105,115,116,76,97,121,111,117,116}),_tb2).Padding=UDim.new(0,6)
+local _p1=Instance.new(_x({85,73,80,97,100,100,105,110,103}),_tb2)
+_p1.PaddingTop=UDim.new(0,8) _p1.PaddingLeft=UDim.new(0,7) _p1.PaddingRight=UDim.new(0,7)
+local _ch=Instance.new(_x({70,114,97,109,101}))
+_ch.Size=_u2(1,-141,1,-52)_ch.Position=_u2(0,131,0,46)_ch.BackgroundColor3=_c3(18,20,30)_ch.BorderSizePixel=0 _ch.ClipsDescendants=true _ch.Parent=_mf
+Instance.new(_x({85,73,67,111,114,110,101,114}),_ch).CornerRadius=UDim.new(0,9)
+Instance.new(_x({85,73,83,116,114,111,107,101}),_ch).Color=_c3(42,48,72)
+local _ts=Instance.new(_x({70,114,97,109,101}))
+_ts.Size=_u2(0,260,0,30)_ts.Position=_u2(0.5,-130,1,10)_ts.BackgroundColor3=_c3(24,28,44)_ts.BorderSizePixel=0 _ts.ZIndex=20 _ts.Parent=_sg
+Instance.new(_x({85,73,67,111,114,110,101,114}),_ts).CornerRadius=UDim.new(0,8)
+Instance.new(_x({85,73,83,116,114,111,107,101}),_ts).Color=_c3(85,195,255)
+local _tlb=Instance.new(_x({84,101,120,116,76,97,98,101,108}))
+_tlb.Size=_u2(1,-16,1,0)_tlb.Position=_u2(0,8,0,0)_tlb.BackgroundTransparency=1 _tlb.Text=""_tlb.TextColor3=_c3(235,245,255)_tlb.Font=Enum.Font.GothamSemibold _tlb.TextSize=11 _tlb.ZIndex=21 _tlb.Parent=_ts
+local _tk=0
+local function _nt(m)
+	_tk=_tk+1 local c=_tk _tlb.Text=m
+	_tw(_ts,_t2,{Position=_u2(0.5,-130,1,-44)})
+	task.delay(2.4,function()if c==_tk and _ts and _ts.Parent then _tw(_ts,_t1,{Position=_u2(0.5,-130,1,10)})end end)
+end
+local _tabs,_up={},{}
+local function _mkCat(n)
+	local b=Instance.new(_x({84,101,120,116,66,117,116,116,111,110}))
+	b.Size=_u2(1,0,0,32)b.BackgroundColor3=_c3(25,28,42)b.Text=n b.TextColor3=_c3(165,175,200)b.Font=Enum.Font.GothamSemibold b.TextSize=12 b.AutoButtonColor=false b.Parent=_tb2
+	Instance.new(_x({85,73,67,111,114,110,101,114}),b).CornerRadius=UDim.new(0,7)
+	local ind=Instance.new(_x({70,114,97,109,101}))
+	ind.Size=_u2(0,3,0,16)ind.Position=_u2(0,4,0.5,-8)ind.BackgroundColor3=_c3(90,215,255)ind.BackgroundTransparency=1 ind.BorderSizePixel=0 ind.Parent=b
+	Instance.new(_x({85,73,67,111,114,110,101,114}),ind).CornerRadius=UDim.new(1,0)
+	local pg=Instance.new(_x({83,99,114,111,108,108,105,110,103,70,114,97,109,101}))
+	pg.Size=_u2(1,0,1,0)pg.BackgroundTransparency=1 pg.BorderSizePixel=0 pg.ScrollBarThickness=3 pg.ScrollBarImageColor3=_c3(95,135,255)pg.Visible=false pg.CanvasSize=_u2(0,0,0,0)pg.AutomaticCanvasSize=Enum.AutomaticSize.Y pg.Parent=_ch
+	Instance.new(_x({85,73,76,105,115,116,76,97,121,111,117,116}),pg).Padding=UDim.new(0,6)
+	local pd=Instance.new(_x({85,73,80,97,100,100,105,110,103}),pg)
+	pd.PaddingTop=UDim.new(0,8)pd.PaddingBottom=UDim.new(0,8)pd.PaddingLeft=UDim.new(0,8)pd.PaddingRight=UDim.new(0,10)
+	local function sel()
+		for _,x in ipairs(_tabs)do x.p.Visible=false _tw(x.b,_t1,{BackgroundColor3=_c3(25,28,42),TextColor3=_c3(165,175,200)})_tw(x.i,_t1,{BackgroundTransparency=1})end
+		pg.Visible=true pg.Position=_u2(0,12,0,0)_tw(pg,_t1,{Position=_u2(0,0,0,0)})_tw(b,_t1,{BackgroundColor3=_c3(42,65,125),TextColor3=Color3.new(1,1,1)})_tw(ind,_t1,{BackgroundTransparency=0})
+	end
+	b.MouseEnter:Connect(function()if not pg.Visible then _tw(b,_t1,{BackgroundColor3=_c3(32,37,56)})end end)
+	b.MouseLeave:Connect(function()if not pg.Visible then _tw(b,_t1,{BackgroundColor3=_c3(25,28,42)})end end)
+	b.MouseButton1Click:Connect(sel)
+	table.insert(_tabs,{b=b,p=pg,i=ind})
+	if#_tabs==1 then sel()end
+	return pg
+end
+local function _mkTog(pg,tx,sk,cb)
+	local cd=Instance.new(_x({84,101,120,116,66,117,116,116,111,110}))
+	cd.Size=_u2(1,0,0,34)cd.BackgroundColor3=_c3(25,28,42)cd.Text=""cd.AutoButtonColor=false cd.Parent=pg
+	Instance.new(_x({85,73,67,111,114,110,101,114}),cd).CornerRadius=UDim.new(0,8)
+	local cs=Instance.new(_x({85,73,83,116,114,111,107,101}),cd)cs.Color=_c3(48,56,84)cs.Thickness=1
+	local lb=Instance.new(_x({84,101,120,116,76,97,98,101,108}))
+	lb.Size=_u2(1,-62,1,0)lb.Position=_u2(0,12,0,0)lb.BackgroundTransparency=1 lb.Text=tx lb.TextColor3=_c3(210,218,240)lb.Font=Enum.Font.GothamSemibold lb.TextSize=12 lb.TextXAlignment=Enum.TextXAlignment.Left lb.Parent=cd
+	local pl=Instance.new(_x({70,114,97,109,101}))
+	pl.Size=_u2(0,40,0,20)pl.Position=_u2(1,-50,0.5,-10)pl.BackgroundColor3=_c3(42,46,66)pl.BorderSizePixel=0 pl.Parent=cd
+	Instance.new(_x({85,73,67,111,114,110,101,114}),pl).CornerRadius=UDim.new(1,0)
+	local kb=Instance.new(_x({70,114,97,109,101}))
+	kb.Size=_u2(0,14,0,14)kb.Position=_u2(0,3,0.5,-7)kb.BackgroundColor3=_c3(215,222,240)kb.BorderSizePixel=0 kb.Parent=pl
+	Instance.new(_x({85,73,67,111,114,110,101,114}),kb).CornerRadius=UDim.new(1,0)
+	local function ref(a)
+		local v=_st[sk]
+		local pc=v and _c3(55,195,145)or _c3(42,46,66)
+		local kp=v and _u2(1,-17,0.5,-7)or _u2(0,3,0.5,-7)
+		local sc=v and _c3(65,195,155)or _c3(48,56,84)
+		local tc=v and Color3.new(1,1,1)or _c3(195,205,228)
+		if a then _tw(pl,_t1,{BackgroundColor3=pc})_tw(kb,_t2,{Position=kp})_tw(cs,_t1,{Color=sc})_tw(lb,_t1,{TextColor3=tc})
+		else pl.BackgroundColor3=pc kb.Position=kp cs.Color=sc lb.TextColor3=tc end
+	end
+	ref(false) _up[sk]=ref
+	cd.MouseEnter:Connect(function()_tw(cd,_t1,{BackgroundColor3=_c3(32,36,54)})end)
+	cd.MouseLeave:Connect(function()_tw(cd,_t1,{BackgroundColor3=_c3(25,28,42)})end)
+	cd.MouseButton1Click:Connect(function()_st[sk]=not _st[sk] ref(true) _nt(tx..(_st[sk]and _x({58,32,65,99,116,105,118,97,100,111})or _x({58,32,68,101,115,97,99,116,105,118,97,100,111})))if cb then cb(_st[sk])end end)
+end
+local function _sync()for _,f in pairs(_up)do f(true)end end
+local function _mkBtn(pg,tx,cb)
+	local b=Instance.new(_x({84,101,120,116,66,117,116,116,111,110}))
+	b.Size=_u2(1,0,0,32)b.BackgroundColor3=_c3(28,32,48)b.Text=tx b.TextColor3=_c3(220,228,248)b.Font=Enum.Font.GothamSemibold b.TextSize=12 b.AutoButtonColor=false b.Parent=pg
+	Instance.new(_x({85,73,67,111,114,110,101,114}),b).CornerRadius=UDim.new(0,8)
+	local bs=Instance.new(_x({85,73,83,116,114,111,107,101}),b)bs.Color=_c3(55,68,105)bs.Thickness=1
+	b.MouseEnter:Connect(function()_tw(b,_t1,{BackgroundColor3=_c3(38,46,72)})_tw(bs,_t1,{Color=_c3(90,155,255)})end)
+	b.MouseLeave:Connect(function()_tw(b,_t1,{BackgroundColor3=_c3(28,32,48)})_tw(bs,_t1,{Color=_c3(55,68,105)})end)
+	b.MouseButton1Click:Connect(function()_tw(b,_t1,{BackgroundColor3=_c3(65,115,215)})task.delay(0.16,function()if b and b.Parent then _tw(b,_t1,{BackgroundColor3=_c3(28,32,48)})end end)cb()end)
+end
+local _pPesca=_mkCat(_x({80,101,115,99,97}))
+local _pLuck=_mkCat(_x({83,117,101,114,116,101,32,82,101,97,108}))
+local _pJug=_mkCat(_x({74,117,103,97,100,111,114}))
+local _pVis=_mkCat(_x({86,105,115,117,97,108}))
+local _pTP=_mkCat(_x({73,115,108,97,115,32,47,32,84,80}))
+local _pUt=_mkCat(_x({85,116,105,108,105,100,97,100,101,115}))
+local _hrpN=_x({72,117,109,97,110,111,105,100,82,111,111,116,80,97,114,116})
+local function _hrp()local c=_lp.Character return c and c:FindFirstChild(_hrpN)end
+local function _hum()local c=_lp.Character return c and c:FindFirstChildOfClass(_x({72,117,109,97,110,111,105,100}))end
+local function _tp(cf)local r=_hrp()if r then r.CFrame=cf end end
+local _wp=Instance.new(_x({80,97,114,116}))
+_wp.Name=_x({70,97,109,105,108,121,87,97,116,101,114,76,105,116,101})
+_wp.Size=_v3(36,1,36)_wp.Anchored=true _wp.Transparency=1 _wp.CanCollide=false _wp.Parent=workspace
+local _bv=Instance.new(_x({66,111,100,121,86,101,108,111,99,105,116,121}))
+_bv.MaxForce=_v3(1e5,1e5,1e5)_bv.Velocity=Vector3.zero
+local _bg=Instance.new(_x({66,111,100,121,71,121,114,111}))
+_bg.MaxTorque=_v3(1e5,1e5,1e5)_bg.P=9000
+local function _setFly(en)
+	_st.m6=en
+	local c=_lp.Character local r=c and c:FindFirstChild(_hrpN)local h=c and c:FindFirstChildOfClass(_x({72,117,109,97,110,111,105,100}))
+	if en and r and h then h.PlatformStand=true _bv.Velocity=Vector3.zero _bv.Parent=r _bg.CFrame=r.CFrame _bg.Parent=r
+	else _bv.Parent=nil _bg.Parent=nil if h then h.PlatformStand=false end end
+end
+local function _clk(x,y)
+	pcall(function()_V:SendMouseMoveEvent(x,y,_g)_V:SendMouseButtonEvent(x,y,0,true,_g,1)task.wait(0.02)_V:SendMouseButtonEvent(x,y,0,false,_g,1)end)
+end
+local function _shk()
+	local sg=_pg:FindFirstChild(_x({115,104,97,107,101,117,105}))
+	if not sg or not sg.Enabled then return false end
+	local sz=sg:FindFirstChild(_x({115,97,102,101,122,111,110,101}))
+	local bt=sz and sz:FindFirstChild(_x({98,117,116,116,111,110}))
+	local ins=_G:GetGuiInset()
+	if bt and bt:IsA(_x({71,117,105,66,117,116,116,111,110}))and bt.Visible then
+		local p,s=bt.AbsolutePosition,bt.AbsoluteSize
+		if s.X>0 and s.Y>0 then _clk(p.X+(s.X*0.5),p.Y+(s.Y*0.5)+ins.Y)return true end
+	end
+	for _,d in ipairs(sg:GetDescendants())do
+		if d:IsA(_x({73,109,97,103,101,66,117,116,116,111,110}))or d:IsA(_x({84,101,120,116,66,117,116,116,111,110}))then
+			if d.Visible then local p,s=d.AbsolutePosition,d.AbsoluteSize if s.X>0 and s.Y>0 then _clk(p.X+(s.X*0.5),p.Y+(s.Y*0.5)+ins.Y)return true end end
+		end
+	end
+	return false
+end
+local function _cst()
+	local c=_lp.Character local tl=c and c:FindFirstChildOfClass(_x({84,111,111,108}))
+	if not tl then return end
+	local vl=tl:FindFirstChild(_x({118,97,108,117,101,115}))
+	local cs=vl and vl:FindFirstChild(_x({99,97,115,116,101,100}))
+	if cs and cs.Value==true then return end
+	local vp=_cm and _cm.ViewportSize or Vector2.new(1000,600)
+	local cx,cy=vp.X*0.5,vp.Y*0.5
+	pcall(function()_V:SendMouseMoveEvent(cx,cy,_g)_V:SendMouseButtonEvent(cx,cy,0,true,_g,1)end)
+	task.wait(0.45)
+	pcall(function()_V:SendMouseButtonEvent(cx,cy,0,false,_g,1)end)
+end
+_mkTog(_pPesca,_x({67,97,112,116,117,114,97,32,80,101,114,102,101,99,116,97,32,40,48,37,32,69,115,99,97,112,101,41}),"m4")
+_mkTog(_pPesca,_x({65,117,116,111,32,70,97,114,109,32,78,111,99,104,101}),"m1",function(v)if v then _st.m2=true _st.m3=true _st.m4=true _st.m5=true _st.m11=true _sync()end end)
+_mkTog(_pPesca,_x({65,117,116,111,115,97,99,117,100,105,114}),"m2")
+_mkTog(_pPesca,_x({65,117,116,111,32,82,101,101,108,32,83,117,97,118,101}),"m3")
+_mkTog(_pPesca,_x({65,117,116,111,32,69,113,117,105,112,97,114,32,67,97,241,97}),"m5")
+_mkBtn(_pPesca,_x({83,97,99,117,100,105,114,32,82,225,112,105,100,111,32,40,48,46,48,56,115,41}),function()_st.d1=0.08 _nt(_x({68,101,108,97,121,58,32,48,46,48,56,115}))end)
+_mkBtn(_pPesca,_x({83,97,99,117,100,105,114,32,78,111,114,109,97,108,32,40,48,46,49,50,115,41}),function()_st.d1=0.12 _nt(_x({68,101,108,97,121,58,32,48,46,49,50,115}))end)
+_mkBtn(_pPesca,_x({71,117,97,114,100,97,114,32,83,112,111,116,32,80,101,115,99,97}),function()local r=_hrp()if r then _st.sp=r.CFrame _nt(_x({83,112,111,116,32,103,117,97,114,100,97,100,111}))end end)
+_mkBtn(_pPesca,_x({73,114,32,97,32,83,112,111,116,32,71,117,97,114,100,97,100,111}),function()if _st.sp then _tp(_st.sp)_nt(_x({84,80,32,97,32,115,112,111,116}))else _nt(_x({83,105,110,32,115,112,111,116}))end end)
+_mkBtn(_pLuck,_x({84,80,32,65,98,117,110,100,97,110,99,105,97}),function()local r=_hrp()if not r then return end local z=workspace:FindFirstChild(_x({122,111,110,101,115}))local b,bd=nil,math.huge if z then for _,o in ipairs(z:GetChildren())do if o:IsA(_x({66,97,115,101,80,97,114,116}))then local n=o.Name:lower()if n:find(_x({97,98,117,110,100,97,110,99,101}))or n:find(_x({102,114,101,110,122,121}))then local d=(r.Position-o.Position).Magnitude if d<bd then bd=d b=o end end end end end if b then _tp(b.CFrame+_v3(0,6,0))_nt(b.Name)else _nt(_x({83,105,110,32,109,97,110,99,104,97,115}))end end)
+_mkBtn(_pLuck,_x({84,80,32,84,111,116,101,109,32,65,117,114,111,114,97}),function()_tp(_loc[_x({84,111,116,101,109,32,65,117,114,111,114,97})])_nt(_x({84,111,116,101,109,32,65,117,114,111,114,97}))end)
+_mkBtn(_pLuck,_x({84,80,32,84,111,116,101,109,32,83,117,110,100,105,97,108}),function()_tp(_loc[_x({84,111,116,101,109,32,83,117,110,100,105,97,108})])_nt(_x({84,111,116,101,109,32,83,117,110,100,105,97,108}))end)
+_mkBtn(_pLuck,_x({84,80,32,84,111,116,101,109,32,84,101,109,112,101,115,116}),function()_tp(_loc[_x({84,111,116,101,109,32,84,101,109,112,101,115,116})])_nt(_x({84,111,116,101,109,32,84,101,109,112,101,115,116}))end)
+_mkTog(_pJug,_x({70,108,121,32,40,87,65,83,68,32,43,32,83,112,97,99,101,47,67,116,114,108,41}),"m6",function(v)_setFly(v)end)
+_mkTog(_pJug,_x({67,97,109,105,110,97,114,32,83,111,98,114,101,32,65,103,117,97}),"m9",function(v)_wp.CanCollide=v end)
+_mkTog(_pJug,_x({78,111,99,108,105,112}),"m10")
+_mkBtn(_pJug,_x({70,108,121,32,83,112,101,101,100,58,32,52,53}),function()_st.s2=45 _nt(_x({70,108,121,58,32,52,53}))end)
+_mkBtn(_pJug,_x({70,108,121,32,83,112,101,101,100,58,32,56,53}),function()_st.s2=85 _nt(_x({70,108,121,58,32,56,53}))end)
+_mkBtn(_pJug,_x({86,101,108,111,99,105,100,97,100,58,32,49,54}),function()_st.s1=16 _nt(_x({83,112,101,101,100,58,32,49,54}))end)
+_mkBtn(_pJug,_x({86,101,108,111,99,105,100,97,100,58,32,50,56}),function()_st.s1=28 _nt(_x({83,112,101,101,100,58,32,50,56}))end)
+_mkBtn(_pJug,_x({86,101,108,111,99,105,100,97,100,58,32,52,53}),function()_st.s1=45 _nt(_x({83,112,101,101,100,58,32,52,53}))end)
+_mkBtn(_pJug,_x({83,117,98,105,114,32,43,50,48,32,83,116,117,100,115}),function()local r=_hrp()if r then r.CFrame=r.CFrame+_v3(0,20,0)_nt(_x({43,50,48,32,115,116,117,100,115}))end end)
+_mkTog(_pVis,_x({70,117,108,108,98,114,105,103,104,116}),"m7")
+_mkTog(_pVis,_x({81,117,105,116,97,114,32,78,105,101,98,108,97}),"m8")
+_mkBtn(_pVis,_x({81,117,105,116,97,114,32,83,111,109,98,114,97,115}),function()pcall(function()_L.GlobalShadows=false for _,o in ipairs(_L:GetChildren())do if o:IsA(_x({66,108,117,114,69,102,102,101,99,116}))or o:IsA(_x({83,117,110,82,97,121,115,69,102,102,101,99,116}))or o:IsA(_x({66,108,111,111,109,69,102,102,101,99,116}))then o.Enabled=false end end end)_nt(_x({83,111,109,98,114,97,115,32,79,70,70}))end)
+_mkBtn(_pVis,_x({70,79,86,58,32,57,48}),function()if _cm then _cm.FieldOfView=90 end _nt(_x({70,79,86,58,32,57,48}))end)
+_mkBtn(_pVis,_x({70,79,86,58,32,55,48}),function()if _cm then _cm.FieldOfView=70 end _nt(_x({70,79,86,58,32,55,48}))end)
+for k,v in pairs(_loc)do _mkBtn(_pTP,_x({84,80,58,32})..k,function()_tp(v)_nt(k)end)end
+_mkTog(_pUt,_x({65,110,116,105,45,65,70,75}),"m11")
+_mkBtn(_pUt,_x({82,101,106,111,105,110}),function()pcall(function()_T:TeleportToPlaceInstance(_g.PlaceId,_g.JobId,_lp)end)end)
+_mkBtn(_pUt,_x({68,101,115,116,114,117,105,114,32,72,85,68}),function()_setFly(false)pcall(function()_wp:Destroy()end)_sg:Destroy()end)
+_lp.Idled:Connect(function()if _st.m11 then pcall(function()_A:CaptureController()_A:ClickButton2(Vector2.new())end)end end)
+_mf.Size=_u2(0,0,0,0)_mf.Position=_u2(0.5,0,0.5,0)
+_tw(_mf,_t2,{Size=_u2(0,440,0,315),Position=_u2(0.5,-220,0.5,-157)})
+local _min,_vis=false,true
+_mn.MouseButton1Click:Connect(function()
+	_min=not _min
+	if _min then _tb2.Visible=false _ch.Visible=false _tw(_mf,_t1,{Size=_u2(0,440,0,40)})
+	else _tw(_mf,_t2,{Size=_u2(0,440,0,315)})task.delay(0.12,function()if not _min and _mf and _mf.Parent then _tb2.Visible=true _ch.Visible=true end end)end
+end)
+_cl.MouseButton1Click:Connect(function()
+	_setFly(false)_tw(_mf,_t1,{Size=_u2(0,0,0,0)})
+	task.delay(0.22,function()pcall(function()_wp:Destroy()end)if _sg then _sg:Destroy()end end)
+end)
+_U.InputBegan:Connect(function(inp,gp)
+	if not gp and inp.KeyCode==Enum.KeyCode.H then
+		_vis=not _vis
+		if _vis then _mf.Visible=true _tw(_mf,_t2,{Size=_min and _u2(0,440,0,40)or _u2(0,440,0,315)})
+		else _tw(_mf,_t1,{Size=_u2(0,0,0,0)})task.delay(0.2,function()if not _vis and _mf then _mf.Visible=false end end)end
+	end
+end)
+local _ls,_lc,_lm=0,0,0
+_R.Heartbeat:Connect(function()
+	local nw=tick()
+	if _st.m6 then
+		local c=_lp.Character local r=c and c:FindFirstChild(_hrpN)
+		if r and _cm then
+			local md=Vector3.zero
+			if _U:IsKeyDown(Enum.KeyCode.W)then md+=_cm.CFrame.LookVector end
+			if _U:IsKeyDown(Enum.KeyCode.S)then md-=_cm.CFrame.LookVector end
+			if _U:IsKeyDown(Enum.KeyCode.A)then md-=_cm.CFrame.RightVector end
+			if _U:IsKeyDown(Enum.KeyCode.D)then md+=_cm.CFrame.RightVector end
+			if _U:IsKeyDown(Enum.KeyCode.Space)then md+=_v3(0,1,0)end
+			if _U:IsKeyDown(Enum.KeyCode.LeftControl)then md+=_v3(0,-1,0)end
+			_bv.Velocity=md.Magnitude>0 and md.Unit*_st.s2 or Vector3.zero
+			_bg.CFrame=_cm.CFrame
+		end
+	end
+	if nw-_lm>=0.1 then
+		_lm=nw
+		pcall(function()
+			local c=_lp.Character
+			local h=c and c:FindFirstChildOfClass(_x({72,117,109,97,110,111,105,100}))
+			local r=c and c:FindFirstChild(_hrpN)
+			if h and not _st.m6 and h.WalkSpeed~=_st.s1 then h.WalkSpeed=_st.s1 end
+			if _st.m9 and r then _wp.Position=_v3(r.Position.X,126.5,r.Position.Z)end
+			if _st.m10 and c then
+				for _,pt in ipairs(c:GetDescendants())do
+					if pt:IsA(_x({66,97,115,101,80,97,114,116}))and pt.CanCollide then pt.CanCollide=false end
+				end
+			end
+			if _st.m5 and c and h and not c:FindFirstChildOfClass(_x({84,111,111,108}))then
+				for _,tl in ipairs(_lp[_x({66,97,99,107,112,97,99,107})]:GetChildren())do
+					if tl:IsA(_x({84,111,111,108}))and tl.Name:lower():find(_x({114,111,100}))then h:EquipTool(tl)break end
+				end
+			end
+		end)
+	end
+	if _st.m7 then pcall(function()_L.ClockTime=14 _L.Brightness=2 _L.GlobalShadows=false end)end
+	if _st.m8 then pcall(function()_L.FogEnd=100000 end)end
+	if _st.m1 and(nw-_lc>=2.2)then
+		local sg=_pg:FindFirstChild(_x({115,104,97,107,101,117,105}))
+		local rg=_pg:FindFirstChild(_x({114,101,101,108}))
+		if not(sg and sg.Enabled)and not(rg and rg.Enabled)then
+			local c=_lp.Character
+			if c and c:FindFirstChildOfClass(_x({84,111,111,108}))then _lc=nw task.spawn(_cst)end
+		end
+	end
+	if(_st.m2 or _st.m1)and(nw-_ls>=_st.d1)then _ls=nw _shk()end
+	if _st.m4 or _st.m3 or _st.m1 then
+		pcall(function()
+			local rg=_pg:FindFirstChild(_x({114,101,101,108}))
+			local br=rg and rg:FindFirstChild(_x({98,97,114}))
+			local pb=br and br:FindFirstChild(_x({112,108,97,121,101,114,98,97,114}))
+			local fh=br and br:FindFirstChild(_x({102,105,115,104}))
+			if pb and fh then
+				if _st.m4 then pb.Size=_u2(1,0,pb.Size.Y.Scale,0)pb.Position=_u2(0,0,pb.Position.Y.Scale,0)
+				else pb.Position=_u2(fh.Position.X.Scale,0,pb.Position.Y.Scale,0)end
+			end
+		end)
+	end
+end)
+end)
+if _k8p2 then _k8p2()end
